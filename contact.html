@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaLaunch | Contact & Registration</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">NovaLaunch</a>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="product.html">Product</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="contact.html" class="button button-secondary">Register</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="contact-hero">
+      <div class="container">
+        <p class="eyebrow">Contact form</p>
+        <h1>Register your interest or request a demo.</h1>
+        <p>Fill out the form below and our team will follow up with next steps.</p>
+      </div>
+    </section>
+
+    <section class="container form-section">
+      <form class="contact-form" action="#" method="post">
+        <div class="form-row">
+          <label for="full-name">Full Name</label>
+          <input type="text" id="full-name" name="full-name" placeholder="Jane Doe" required />
+        </div>
+        <div class="form-row">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+        </div>
+        <div class="form-row">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" name="phone" placeholder="(555) 123-4567" pattern="[0-9\-\s()]+" required />
+        </div>
+        <div class="form-row">
+          <label for="date">Preferred Contact Date</label>
+          <input type="date" id="date" name="date" required />
+        </div>
+        <div class="form-row">
+          <label for="interest">I'm interested in</label>
+          <select id="interest" name="interest" required>
+            <option value="">Select an option</option>
+            <option value="launch-site">Launch site</option>
+            <option value="product-demo">Product demo</option>
+            <option value="branding-support">Branding support</option>
+            <option value="growth-plan">Growth plan</option>
+          </select>
+        </div>
+
+        <fieldset class="form-group">
+          <legend>Business stage</legend>
+          <label><input type="radio" name="stage" value="idea" required /> Idea stage</label>
+          <label><input type="radio" name="stage" value="prototype" /> Prototype</label>
+          <label><input type="radio" name="stage" value="growth" /> Growth stage</label>
+        </fieldset>
+
+        <fieldset class="form-group">
+          <legend>Goals for this product</legend>
+          <label><input type="checkbox" name="goals" value="awareness" /> Build awareness</label>
+          <label><input type="checkbox" name="goals" value="signups" /> Increase signups</label>
+          <label><input type="checkbox" name="goals" value="feedback" /> Collect feedback</label>
+          <label><input type="checkbox" name="goals" value="partnerships" /> Find partners</label>
+        </fieldset>
+
+        <div class="form-row">
+          <label for="comments">Tell us more</label>
+          <textarea id="comments" name="comments" rows="5" placeholder="Share your goals or questions..." required></textarea>
+        </div>
+
+        <div class="form-actions">
+          <button type="submit" class="button">Submit</button>
+          <button type="reset" class="button button-secondary">Reset</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer simple-footer">
+    <div class="container footer-grid">
+      <div>
+        <h2>NovaLaunch</h2>
+        <p>We're excited to help your product launch take off.</p>
+      </div>
+      <div>
+        <h3>Connect</h3>
+        <p>hello@novalaunch.com</p>
+        <p>+1 555 012 3456</p>
+      </div>
+    </div>
+    <p class="footer-note">© 2026 NovaLaunch. Designed for early-stage product launches.</p>
+  </footer>
+</body>
+</html>
